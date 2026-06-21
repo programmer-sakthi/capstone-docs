@@ -1,0 +1,11 @@
+Features in the application :
+
+- AI Mental Health Companion (24/7 Chat Support) 
+- Counsellor booking in institution level 
+- Anonymous Self-Assessment Screening
+- Mood & Emotion Tracking ( daily mood check ins using emojis/sliders )
+- crisis detection and emergency alert 
+- regional language support 
+- Anonymous Peer Support Communities
+- Mental Health Analytics Dashboard (For Institutions)  ( department wise stress level and concerns .. )
+- Resource Hub
